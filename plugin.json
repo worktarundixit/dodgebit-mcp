@@ -1,0 +1,21 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "dodgebit",
+  "displayName": "Dodgebit",
+  "version": "0.1.0",
+  "description": "Run ownership-verified defensive security scans, inspect redacted findings and 0-100 scores, and fetch copy-paste fixes.",
+  "logo": "assets/logo-400.png",
+  "suggestedPrompts": [
+    "List my verified Dodgebit domains and their latest security scores",
+    "Run a defensive surface scan on my verified domain and summarize the top findings",
+    "Get the fix snippet for the most severe finding on my domain"
+  ],
+  "author": {
+    "name": "Dodgebit",
+    "url": "https://dodgebit.com"
+  },
+  "homepage": "https://dodgebit.com/docs/mcp",
+  "repository": "https://github.com/worktarundixit/dodgebit-mcp",
+  "license": "MIT",
+  "keywords": ["dodgebit", "security", "sast", "scanner", "devsecops", "remediation", "mcp"]
+}

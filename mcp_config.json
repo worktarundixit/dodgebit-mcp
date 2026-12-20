@@ -1,0 +1,18 @@
+{
+  "mcpServers": {
+    "dodgebit": {
+      "serverUrl": "https://api.dodgebit.com/mcp",
+      "headers": {
+        "Authorization": "Bearer ${DODGEBIT_API_KEY}"
+      },
+      "variables": [
+        {
+          "name": "DODGEBIT_API_KEY",
+          "title": "Dodgebit API Key",
+          "description": "Scoped Dodgebit API key (dgb_live_...) with scans:read, plus scans:write to let the agent start defensive scans.",
+          "link": "https://dodgebit.com/docs/api"
+        }
+      ]
+    }
+  }
+}
