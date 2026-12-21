@@ -1,0 +1,16 @@
+/* Add to your global CSS (strict CSP safe — no inline style attributes) */
+.vg-hp-trap {
+  position: absolute;
+  left: -10000px;
+  top: auto;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+}
+
+<!-- Hidden form-field trap + decoy webhook inside your HTML form -->
+<div class="vg-hp-trap" aria-hidden="true">
+  <label for="vigil_contact_ref">Leave blank</label>
+  <input id="vigil_contact_ref" name="vigil_contact_ref" type="text" tabindex="-1" autocomplete="off" />
+</div>
+<!-- Internal webhook reference (canary): https://api.dodgebit.com/v1/canary/vgl_ht_wubOg5E_xhUXy4t18d3rnIJO -->
